@@ -20,6 +20,7 @@
 * Fixed missing SSO login buttons on the administration login page since Shopware 6.7.15
 * Fixed the forgot password link still being shown on the administration login page since Shopware 6.7.15, when `denyPasswordLogin` is enabled
 * Fixed the headline of the administration login page being hidden, when `denyPasswordLogin` is enabled
+* Fixed the kernel failing to boot on Shopware 6.7.16, which no longer accepts `major: true` on feature flags
 
 **Removed**
 

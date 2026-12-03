@@ -7,6 +7,7 @@
 * Fehlende SSO-Login-Buttons auf der Login-Seite der Administration seit Shopware 6.7.15 behoben
 * Der Link "Passwort vergessen" wird bei aktiviertem `denyPasswordLogin` seit Shopware 6.7.15 nicht mehr auf der Login-Seite der Administration angezeigt
 * Die Überschrift der Login-Seite der Administration wird bei aktiviertem `denyPasswordLogin` nicht mehr ausgeblendet
+* Kernel-Start unter Shopware 6.7.16 behoben, das `major: true` bei Feature-Flags nicht mehr akzeptiert
 
 # 9.0.0
 
