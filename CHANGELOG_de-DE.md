@@ -4,6 +4,10 @@
 
 * Der One-Time-Token-Grant stellte auch für inaktive Benutzer ein Access-Token aus. Shopware 6.7.13 und neuer lehnen dieses Token bei jeder API-Anfrage ab, wodurch die Administration nach dem SSO-Login leer blieb; der Grant lehnt nun wie der Passwort-Grant mit `invalid_credentials` ab
 * Die Login-Seite der Administration ignorierte einen fehlgeschlagenen One-Time-Token-Austausch. Sie zeigt nun dieselbe Benachrichtigung wie ein fehlgeschlagener Passwort-Login an und entfernt den `state`-Parameter, damit ein Neuladen den Austausch nicht wiederholt
+* Fehlende SSO-Login-Buttons auf der Login-Seite der Administration seit Shopware 6.7.15 behoben
+* Der Link "Passwort vergessen" wird bei aktiviertem `denyPasswordLogin` seit Shopware 6.7.15 nicht mehr auf der Login-Seite der Administration angezeigt
+* Die Überschrift der Login-Seite der Administration wird bei aktiviertem `denyPasswordLogin` nicht mehr ausgeblendet
+* Kernel-Start unter Shopware 6.7.16 behoben, das `major: true` bei Feature-Flags nicht mehr akzeptiert
 
 # 9.0.0
 
